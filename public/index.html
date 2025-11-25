@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DHT11 Realtime</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">DHT11 Realtime Monitor</div>
+
+    <div class="value-box">
+        Nhiệt độ: <span id="temp">--</span> °C<br>
+        Độ ẩm: <span id="humi">--</span> %
+    </div>
+
+    <canvas id="tempChart"></canvas>
+    <canvas id="humiChart" style="margin-top: 40px;"></canvas>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+  

@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f4f7fb;
+    color: #333;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#temp {
+    font-size: 28px;
+    color: #d9534f; /* màu đỏ */
+    font-weight: bold;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+canvas {
+    margin-top: 20px;
+    width: 100% !important;
+    height: 300px !important;
+}
+
+/* Tiêu đề */
+.header {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #2196f3;
+}
+
+/* Khung giá trị hiện tại */
+.value-box {
+    background: #fff3cd;
+    border-left: 6px solid #ff9800;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+}
